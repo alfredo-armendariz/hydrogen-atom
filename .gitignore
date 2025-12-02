@@ -1,0 +1,48 @@
+## Fortran/C/C++ build artifacts
+#*.o
+#*.mod
+#*.exe
+#*.out
+#*.a
+#*.so
+#
+## Python junk
+#__pycache__/
+#*.py[cod]
+#.venv/
+#.env
+#
+## Jupyter (if you ever add notebooks)
+#.ipynb_checkpoints/
+#
+## Results/data (keep scripts to regenerate instead)
+#Results/
+#old/
+#Raw_Results/
+
+
+
+
+
+# Ignore everything by default
+*
+
+# ...except these (negative rules)
+# Essentials
+!.gitignore
+!README.md
+!Makefile
+
+# Fortran files
+!vectores.f90
+!physical_constants.f90
+!polynomials.f90
+!quadrature.f90
+!parhamiltonian.f90
+
+# Python files
+!graph.py
+!graph_hydrogen.py
+!parhamiltonian.py
+
+# C++ files
